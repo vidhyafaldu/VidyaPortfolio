@@ -675,3 +675,16 @@ nav a:hover {
     }
 
 }
+
+.github-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.github-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
